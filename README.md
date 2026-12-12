@@ -77,12 +77,12 @@ AI security & red teaming     prompt injection, model and sandbox reconnaissance
 
 | Project | What it is |
 | --- | --- |
-| **AI-Eye** | Security scanner for Hugging Face repositories and models. |
-| **PRMPTKit** | Toolkit for AI red teaming, prompt injection, and jailbreak testing. |
-| **Synscope** | Multi-INT OSINT fusion and investigation toolkit. |
-| **Web-Cross** | Web vulnerability assessment and security testing framework. |
-| **Nodeline** | Local-first visual workspace for investigations and OSINT workflows. |
-| **DorkForge** | Query compiler for building and organizing OSINT search queries. |
+| [**apkinspect**](https://github.com/MacTash/apkinspect) | Static decryptors and unpackers for packed Android APKs: XOR/AES dropper payloads, string oracles, split-array keys, dpt-shell unpacking, manifest repair. |
+| [**siti-msd5043-research**](https://github.com/MacTash/siti-msd5043-research) | Firmware research artifacts for the SITI HD+ CCH-8000DEI (MStar MSD5043): acquisition tools, redacted UART captures, flash maps, verified extracts. |
+| [**Vakula**](https://github.com/MacTash/Vakula) | Terminal-native geopolitical situational awareness workspace. Evidence first: the model interprets intelligence state, it never determines reality. |
+| [**web-cross**](https://github.com/MacTash/web-cross) | Web vulnerability scanner that aims to produce a professional report at the end of a scan. |
+| [**DorkForge**](https://github.com/MacTash/DorkForge) | Tactical OSINT query compiler for crafting, visualizing, and managing advanced search-engine dorks. |
+| [**ModelHarrier**](https://github.com/MacTash/ModelHarrier) | Security scanner for Hugging Face models and repositories, with a web front end. |
 
 ---
 
