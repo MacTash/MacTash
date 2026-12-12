@@ -5,8 +5,7 @@
 <h1 align="center">Mayukh Dey <sub>(MacTash)</sub></h1>
 
 <p align="center">
-  <b>Android malware analysis · APK reverse engineering · firmware teardowns · OSINT</b><br>
-  <sub>I take unfamiliar systems apart, document what they actually do, and publish the evidence.</sub>
+  <b>Android malware analysis · APK reverse engineering · firmware teardowns · OSINT</b>
 </p>
 
 <p align="center">
