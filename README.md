@@ -98,6 +98,5 @@ AI security & red teaming     prompt injection, model and sandbox reconnaissance
 <p align="center">
   <a href="https://www.deysec.in">deysec.in</a> ·
   <a href="https://loop.runs-on.dev/">loop.runs-on.dev</a> ·
-  <a href="https://github.com/MacTash">GitHub</a> ·
   <a href="https://tryhackme.com/p/MacTash">TryHackMe</a>
 </p>
