@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="Banner" width="1200">
+  <img src="banner-dither.gif" alt="Banner" width="800">
 </p>
 
 <h1 align="center">Mayukh Dey <sub>(MacTash)</sub></h1>
