@@ -1,50 +1,41 @@
 <p align="center">
-  <img src="banner-dither.webp" alt="Banner" width="800">
-</p>
-
-<h1 align="center">Mayukh Dey <sub>(MacTash)</sub></h1>
-
-<p align="center">
-  <b>Android malware analysis · APK reverse engineering · firmware teardowns · OSINT</b>
+  <img src="assets/banner-dither.webp" alt="Dithered eye glowing amber over a bone-white dot-matrix mountain range" width="800">
 </p>
 
 <p align="center">
-  <a href="https://www.deysec.in"><img src="https://img.shields.io/badge/portfolio-deysec.in-111111?style=for-the-badge&logo=firefoxbrowser&logoColor=b3d16b" alt="Portfolio"></a>
-  <a href="https://loop.runs-on.dev/"><img src="https://img.shields.io/badge/notes-loop.runs--on.dev-111111?style=for-the-badge&logo=rss&logoColor=b3d16b" alt="Loop"></a>
-  <a href="https://tryhackme.com/p/MacTash"><img src="https://img.shields.io/badge/TryHackMe-MacTash-111111?style=for-the-badge&logo=tryhackme&logoColor=red" alt="TryHackMe"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/wordmark-light.png">
+    <img alt="Mayukh Dey / MacTash, Cybersecurity Researcher" src="assets/wordmark-dark.png" width="600">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://x.com/MacInTheLoop"><img src="https://img.shields.io/badge/X-@MacInTheLoop-111111?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.linkedin.com/in/mayukh-dey-3a8716277/"><img src="https://img.shields.io/badge/LinkedIn-Mayukh_Dey-111111?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:macinloop@proton.me"><img src="https://img.shields.io/badge/email-macinloop@proton.me-111111?style=flat-square&logo=protonmail&logoColor=white" alt="Email"></a>
+  I build security tools and break things (mostly the latter).<br>
+  <sub>Android malware analysis · APK reverse engineering · firmware teardowns · OSINT</sub>
 </p>
 
----
+<p align="center">
+  <a href="https://www.deysec.in"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=deysec.in&logo=firefoxbrowser&logoColor=f4c266&labelColor=0a0b0d&color=15120c" alt="deysec.in"></a>
+  <a href="https://loop.runs-on.dev/"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=loop.runs-on.dev&logo=rss&logoColor=f4c266&labelColor=0a0b0d&color=15120c" alt="loop.runs-on.dev"></a>
+  <a href="https://tryhackme.com/p/MacTash"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=TryHackMe&logo=tryhackme&logoColor=f4c266&labelColor=0a0b0d&color=15120c" alt="TryHackMe"></a>
+  <a href="https://x.com/MacInTheLoop"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=@MacInTheLoop&logo=x&logoColor=f4c266&labelColor=0a0b0d&color=15120c" alt="X: @MacInTheLoop"></a>
+  <a href="https://www.linkedin.com/in/mayukh-dey/"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=LinkedIn&labelColor=0a0b0d&color=15120c" alt="LinkedIn"></a>
+  <a href="mailto:macinloop@proton.me"><img src="https://img.shields.io/static/v1?style=flat-square&label=&message=email&logo=protonmail&logoColor=f4c266&labelColor=0a0b0d&color=15120c" alt="email"></a>
+</p>
 
-## What I work on
+## 01 / What I work on
 
 ```text
-Android malware analysis      static + dynamic APK teardowns, droppers, banking trojans
-APK reverse engineering       jadx, apktool, Frida, manifest and DEX-level analysis
-Firmware teardowns            SPI flash dumps, resource formats, custom decompression
-Threat infrastructure         smishing kits, C2 panels, Firebase-backed operations
-OSINT & attribution           indexing leaks, hosting panels, operator tradecraft
-AI security & red teaming     prompt injection, model and sandbox reconnaissance
+android malware   static + dynamic APK teardowns, droppers, banking trojans
+apk reversing     jadx, apktool, Frida, manifest and DEX-level analysis
+firmware          SPI flash dumps, resource formats, custom decompression
+threat infra      smishing kits, C2 panels, Firebase-backed operations
+osint             leak indexing, hosting panels, operator tradecraft
+ai security       prompt injection, model and sandbox reconnaissance
 ```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/APK_Analysis-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Android_Malware-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Firmware_RE-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Threat_Intel-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/OSINT-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/AI_Security-1a1a1a?style=flat-square">
-</p>
-
----
-
-## Selected writeups
+## 02 / Selected writeups
 
 | Writeup | What it covers |
 | --- | --- |
@@ -53,27 +44,7 @@ AI security & red teaming     prompt injection, model and sandbox reconnaissance
 | [The Continuous Leakage of AI Chats Persists](https://www.deysec.in/blog/the-continuous-leakage-of-ai-chats-persists) | Ten providers, ~150 live shared-chat pages still indexed by search engines. |
 | [What Is BGP Hijacking?](https://www.deysec.in/blog/bgp-hijacking-explainer) | Routing fundamentals plus a three-part Telegram BGP blocking investigation. |
 
----
-
-## Tooling
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB">
-  <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8B9CC">
-  <img src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=4EAA25">
-  <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FCC624">
-  <img src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=3DDC84">
-  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED">
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032">
-</p>
-
-<p align="center">
-  <sub><code>jadx</code> · <code>apktool</code> · <code>Frida</code> · <code>Ghidra</code> · <code>radare2</code> · <code>Burp Suite</code> · <code>Wireshark</code> · <code>binwalk</code> · <code>ffmpeg</code></sub>
-</p>
-
----
-
-## Projects
+## 03 / Projects
 
 | Project | What it is |
 | --- | --- |
@@ -83,18 +54,11 @@ AI security & red teaming     prompt injection, model and sandbox reconnaissance
 | [**DorkForge**](https://github.com/MacTash/DorkForge) | Tactical OSINT query compiler for crafting, visualizing, and managing advanced search-engine dorks. |
 | [**ModelHarrier**](https://github.com/MacTash/ModelHarrier) | Security scanner for Hugging Face models and repositories, with a web front end. |
 
----
+## 04 / Tooling
 
-## Loop
+**Languages** Python · C · Bash · Linux · Android · Docker · Git<br>
+**Toolkit** jadx · apktool · Frida · Ghidra · radare2 · Burp Suite · Wireshark · binwalk · ffmpeg
 
-`loop.runs-on.dev` is where the working notes live: APK teardowns, firmware dumps, stray findings, and things that do not belong on a portfolio page.
+## 05 / Loop
 
-**→ [loop.runs-on.dev](https://loop.runs-on.dev/)**
-
----
-
-<p align="center">
-  <a href="https://www.deysec.in">deysec.in</a> ·
-  <a href="https://loop.runs-on.dev/">loop.runs-on.dev</a> ·
-  <a href="https://tryhackme.com/p/MacTash">TryHackMe</a>
-</p>
+Working notes live at **[loop.runs-on.dev](https://loop.runs-on.dev/)**: APK teardowns, firmware dumps, stray findings, and the things that do not belong on a portfolio page.
