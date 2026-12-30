@@ -20,78 +20,107 @@
   <a href="mailto:macinloop@proton.me"><img src="https://img.shields.io/badge/email-macinloop@proton.me-111111?style=flat-square&logo=protonmail&logoColor=white" alt="Email"></a>
 </p>
 
----
-
-## What I work on
-
-```text
-Android malware analysis      static + dynamic APK teardowns, droppers, banking trojans
-APK reverse engineering       jadx, apktool, Frida, manifest and DEX-level analysis
-Firmware teardowns            SPI flash dumps, resource formats, custom decompression
-Threat infrastructure         smishing kits, C2 panels, Firebase-backed operations
-OSINT & attribution           indexing leaks, hosting panels, operator tradecraft
-AI security & red teaming     prompt injection, model and sandbox reconnaissance
-```
-
-<p align="center">
-  <img src="https://img.shields.io/badge/APK_Analysis-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Android_Malware-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Firmware_RE-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/Threat_Intel-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/OSINT-1a1a1a?style=flat-square">
-  <img src="https://img.shields.io/badge/AI_Security-1a1a1a?style=flat-square">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/body/sec-01-what-i-work-on-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/body/sec-01-what-i-work-on-light.png">
+    <img src="assets/body/sec-01-what-i-work-on-dark.png" alt="01 - What I work on" width="846">
+  </picture>
 </p>
 
----
-
-## Selected writeups
-
-| Writeup | What it covers |
-| --- | --- |
-| [Inside a SITI MSD5043 Firmware Dump](https://www.deysec.in/research/inside-a-siti-msd5043-firmware-dump) | 16 MiB SPI NOR image: resource tables, a custom LZSS decoder, channel databases, and a one-frame boot video. |
-| [Smishing Kit Analysis: Axis Bank Campaign](https://www.deysec.in/research/axis-bank-scam-analysis) | Flutter phishing app, an SMS-interceptor APK, and a misconfigured Firebase Realtime Database used as C2. 210 victims. |
-| [The Continuous Leakage of AI Chats Persists](https://www.deysec.in/blog/the-continuous-leakage-of-ai-chats-persists) | Ten providers, ~150 live shared-chat pages still indexed by search engines. |
-| [What Is BGP Hijacking?](https://www.deysec.in/blog/bgp-hijacking-explainer) | Routing fundamentals plus a three-part Telegram BGP blocking investigation. |
-
----
-
-## Tooling
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB">
-  <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8B9CC">
-  <img src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=4EAA25">
-  <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FCC624">
-  <img src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=3DDC84">
-  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED">
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032">
+<p>
+  <img src="assets/body/capabilities.png" alt="Capabilities: 01 Android malware analysis, static + dynamic APK teardowns, droppers, banking trojans. 02 APK reverse engineering, jadx, apktool, Frida, manifest and DEX-level analysis. 03 Firmware teardowns, SPI flash dumps, resource formats, custom decompression. 04 Threat infrastructure, smishing kits, C2 panels, Firebase-backed operations. 05 OSINT &amp; attribution, indexing leaks, hosting panels, operator tradecraft. 06 AI security and red teaming, prompt injection, model and sandbox reconnaissance." width="846">
 </p>
 
-<p align="center">
-  <sub><code>jadx</code> · <code>apktool</code> · <code>Frida</code> · <code>Ghidra</code> · <code>radare2</code> · <code>Burp Suite</code> · <code>Wireshark</code> · <code>binwalk</code> · <code>ffmpeg</code></sub>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/body/sec-02-selected-writeups-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/body/sec-02-selected-writeups-light.png">
+    <img src="assets/body/sec-02-selected-writeups-dark.png" alt="02 - Selected writeups" width="846">
+  </picture>
 </p>
 
----
+<table>
+  <thead>
+    <tr>
+      <th align="left">Fig.</th>
+      <th align="left">Writeup</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="120"><a href="https://www.deysec.in/research/inside-a-siti-msd5043-firmware-dump"><img src="assets/body/t-firmware.png" alt="Firmware chip in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://www.deysec.in/research/inside-a-siti-msd5043-firmware-dump">Inside a SITI MSD5043 Firmware Dump</a><br>16 MiB SPI NOR image: resource tables, a custom LZSS decoder, channel databases, and a one-frame boot video.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://www.deysec.in/research/axis-bank-scam-analysis"><img src="assets/body/t-smishing.png" alt="Phone receiving message bubbles in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://www.deysec.in/research/axis-bank-scam-analysis">Smishing Kit Analysis: Axis Bank Campaign</a><br>Flutter phishing app, an SMS-interceptor APK, and a misconfigured Firebase Realtime Database used as C2. 210 victims.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://www.deysec.in/blog/the-continuous-leakage-of-ai-chats-persists"><img src="assets/body/t-aichats.png" alt="Chat bubbles leaking dots in halftone" width="92" height="54"></a></td>
+      <td><a href="https://www.deysec.in/blog/the-continuous-leakage-of-ai-chats-persists">The Continuous Leakage of AI Chats Persists</a><br>Ten providers, ~150 live shared-chat pages still indexed by search engines.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://www.deysec.in/blog/bgp-hijacking-explainer"><img src="assets/body/t-bgp.png" alt="Network nodes with a diverted route in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://www.deysec.in/blog/bgp-hijacking-explainer">What Is BGP Hijacking?</a><br>Routing fundamentals plus a three-part Telegram BGP blocking investigation.</td>
+    </tr>
+  </tbody>
+</table>
 
-## Projects
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/body/sec-03-tooling-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/body/sec-03-tooling-light.png">
+    <img src="assets/body/sec-03-tooling-dark.png" alt="03 - Tooling" width="846">
+  </picture>
+</p>
 
-| Project | What it is |
-| --- | --- |
-| [**dvkpry**](https://github.com/MacTash/dvkpry) | Static decryptors and unpackers for packed Android APKs: XOR/AES dropper payloads, string oracles, split-array keys, dpt-shell unpacking, manifest repair. |
-| [**siti-msd5043-research**](https://github.com/MacTash/siti-msd5043-research) | Firmware research artifacts for the SITI HD+ CCH-8000DEI (MStar MSD5043): acquisition tools, redacted UART captures, flash maps, verified extracts. |
-| [**web-cross**](https://github.com/MacTash/web-cross) | Web vulnerability scanner that aims to produce a professional report at the end of a scan. |
-| [**DorkForge**](https://github.com/MacTash/DorkForge) | Tactical OSINT query compiler for crafting, visualizing, and managing advanced search-engine dorks. |
-| [**ModelHarrier**](https://github.com/MacTash/ModelHarrier) | Security scanner for Hugging Face models and repositories, with a web front end. |
+<p>
+  <img src="assets/body/tooling.png" alt="03 - Tooling. Languages: Python, C, Bash, Linux, Android, Docker, Git. Toolkit: jadx, apktool, Frida, Ghidra, radare2, Burp Suite, Wireshark, binwalk, ffmpeg." width="846">
+</p>
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/body/sec-04-projects-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/body/sec-04-projects-light.png">
+    <img src="assets/body/sec-04-projects-dark.png" alt="04 - Projects" width="846">
+  </picture>
+</p>
 
-## Loop
+<table>
+  <thead>
+    <tr>
+      <th align="left">Fig.</th>
+      <th align="left">Project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="120"><a href="https://github.com/MacTash/dvkpry"><img src="assets/body/t-dvkpry.png" alt="Open padlock in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://github.com/MacTash/dvkpry"><strong>dvkpry</strong></a><br>Static decryptors and unpackers for packed Android APKs: XOR/AES dropper payloads, string oracles, split-array keys, dpt-shell unpacking, manifest repair.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://github.com/MacTash/siti-msd5043-research"><img src="assets/body/t-siti.png" alt="Flash chip with board traces in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://github.com/MacTash/siti-msd5043-research"><strong>siti-msd5043-research</strong></a><br>Firmware research artifacts for the SITI HD+ CCH-8000DEI (MStar MSD5043): acquisition tools, redacted UART captures, flash maps, verified extracts.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://github.com/MacTash/web-cross"><img src="assets/body/t-webcross.png" alt="Crosshair reticle in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://github.com/MacTash/web-cross"><strong>web-cross</strong></a><br>Web vulnerability scanner that aims to produce a professional report at the end of a scan.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://github.com/MacTash/DorkForge"><img src="assets/body/t-dorkforge.png" alt="Magnifier with asterisk in halftone dots" width="92" height="54"></a></td>
+      <td><a href="https://github.com/MacTash/DorkForge"><strong>DorkForge</strong></a><br>Tactical OSINT query compiler for crafting, visualizing, and managing advanced search-engine dorks.</td>
+    </tr>
+    <tr>
+      <td width="120"><a href="https://github.com/MacTash/ModelHarrier"><img src="assets/body/t-modelharrier.png" alt="Wireframe cube with scan dots in halftone" width="92" height="54"></a></td>
+      <td><a href="https://github.com/MacTash/ModelHarrier"><strong>ModelHarrier</strong></a><br>Security scanner for Hugging Face models and repositories, with a web front end.</td>
+    </tr>
+  </tbody>
+</table>
 
-`loop.runs-on.dev` is where the working notes live: APK teardowns, firmware dumps, stray findings, and things that do not belong on a portfolio page.
-
-**→ [loop.runs-on.dev](https://loop.runs-on.dev/)**
-
----
+<p>
+  <a href="https://loop.runs-on.dev/"><img src="assets/body/loop-card.png" alt="05 - Loop: loop.runs-on.dev is where the working notes live: APK teardowns, firmware dumps, stray findings, and things that do not belong on a portfolio page." width="846"></a>
+</p>
 
 <p align="center">
   <a href="https://www.deysec.in">deysec.in</a> ·
